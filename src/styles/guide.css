@@ -1,0 +1,276 @@
+/* Floating 3D Multi-Angle Portrait Creative Guide */
+.creative-guide-dock {
+  position: fixed;
+  bottom: 24px;
+  inset-inline-end: 24px;
+  z-index: 350;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.creative-guide-dock > * {
+  pointer-events: auto;
+}
+
+.guide-thought-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  max-width: 285px;
+}
+
+.creative-guide-dock .guide-idea-card {
+  padding: 0.9rem 1rem;
+  border-radius: 20px;
+  background: rgba(8, 12, 22, 0.92);
+  border: 1px solid rgba(96, 165, 250, 0.36);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.65),
+    0 0 28px rgba(37, 99, 235, 0.18);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.creative-guide-dock .guide-idea-card:hover {
+  background: rgba(10, 15, 28, 0.96);
+  border-color: rgba(96, 165, 250, 0.55);
+}
+
+.guide-idea-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.guide-idea-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #93c5fd;
+  background: rgba(37, 99, 235, 0.18);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+}
+
+.guide-bulb-icon {
+  color: #60a5fa;
+}
+
+.guide-close-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #a1a1aa;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.guide-close-btn:hover {
+  color: #ffffff;
+  background: rgba(37, 99, 235, 0.3);
+}
+
+.guide-idea-text {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #e4e4e7;
+  margin-bottom: 0.65rem;
+  min-height: 2.6em;
+}
+
+.guide-caret {
+  display: inline-block;
+  margin-inline-start: 2px;
+  color: #60a5fa;
+  animation: guideBlink 0.75s infinite;
+}
+
+@keyframes guideBlink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.guide-idea-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #60a5fa;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.guide-idea-cta:hover {
+  color: #93c5fd;
+}
+
+.guide-thought-dots {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  padding-inline-end: 34px;
+}
+
+.guide-dot-lg,
+.guide-dot-sm {
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(96, 165, 250, 0.42);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.guide-dot-lg {
+  width: 11px;
+  height: 11px;
+}
+
+.guide-dot-sm {
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 5px;
+}
+
+/* 3D Multi-Angle Avatar Medallion */
+.guide-head-btn {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  perspective: 800px;
+}
+
+.guide-head-float {
+  width: 100%;
+  height: 100%;
+}
+
+.guide-head-3d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.guide-head-glow {
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.55), transparent 72%);
+  filter: blur(14px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.guide-avatar-medallion {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #070b16;
+  border: 2.5px solid rgba(96, 165, 250, 0.65);
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.65),
+    0 0 0 4px rgba(37, 99, 235, 0.14),
+    inset 0 0 20px rgba(37, 99, 235, 0.22);
+  z-index: 1;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.guide-avatar-medallion.is-hovered {
+  transform: scale(1.05);
+  border-color: #93c5fd;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.72),
+    0 0 24px rgba(59, 130, 246, 0.45);
+}
+
+.guide-avatar-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transform: scale(1.1);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  pointer-events: none;
+}
+
+.guide-avatar-img.is-visible {
+  opacity: 1;
+}
+
+.guide-spark-badge {
+  position: absolute;
+  top: 2px;
+  inset-inline-end: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #60a5fa, #2563eb);
+  border: 2px solid #070b16;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.55);
+  z-index: 2;
+}
+
+@media (max-width: 640px) {
+  .creative-guide-dock {
+    bottom: 14px;
+    inset-inline-end: 14px;
+  }
+
+  .guide-thought-wrap {
+    max-width: 240px;
+  }
+
+  .creative-guide-dock .guide-idea-card {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .guide-idea-text {
+    font-size: 0.78rem;
+  }
+
+  .guide-head-btn {
+    width: 78px;
+    height: 78px;
+  }
+
+  .guide-thought-dots {
+    padding-inline-end: 26px;
+  }
+}
+
+@media print {
+  .creative-guide-dock {
+    display: none !important;
+  }
+}
