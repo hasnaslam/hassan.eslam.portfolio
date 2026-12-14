@@ -1,16 +1,15 @@
-/* Skills & Workflow Styles */
+/* Skills & Workflow — Surface 1 Cards & Clean Hairlines */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
+  gap: 1.15rem;
 }
 
 .skill-card {
-  padding: 2.2rem 1.8rem;
+  padding: 1.9rem 1.65rem;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
   position: relative;
   overflow: hidden;
   --mx: 50%;
@@ -21,14 +20,14 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(240px circle at var(--mx) var(--my), rgba(37, 99, 235, 0.18), transparent 70%);
+  background: radial-gradient(220px circle at var(--mx) var(--my), rgba(0, 153, 255, 0.1), transparent 70%);
   opacity: 0;
-  transition: opacity 0.35s ease;
+  transition: opacity 0.28s ease;
   pointer-events: none;
 }
 
 .skill-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-3px);
 }
 
 .skill-card:hover::before {
@@ -36,89 +35,91 @@
 }
 
 .skill-icon-wrapper {
-  width: 54px;
-  height: 54px;
-  background: rgba(37, 99, 235, 0.12);
-  border: 1px solid rgba(96, 165, 250, 0.25);
-  border-radius: 15px;
+  width: 46px;
+  height: 46px;
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-md);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 1.3rem;
-  transition: all 0.35s ease;
+  margin-bottom: 1.15rem;
+  transition: border-color 0.25s ease, background 0.25s ease;
 }
 
 .skill-icon {
-  color: var(--accent-light);
-  transition: all 0.35s ease;
+  color: var(--ink);
+  transition: color 0.25s ease;
 }
 
 .skill-card:hover .skill-icon-wrapper {
-  background: var(--accent-color);
-  transform: scale(1.08) rotate(4deg);
-  box-shadow: 0 0 22px rgba(37, 99, 235, 0.45);
+  border-color: var(--accent-blue);
+  background: rgba(0, 153, 255, 0.12);
 }
 
 .skill-card:hover .skill-icon {
-  color: #ffffff;
+  color: var(--accent-blue);
 }
 
 .skill-title {
-  font-size: 1.2rem;
-  font-weight: 600;
-  margin-bottom: 0.6rem;
-  color: #ffffff;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
 }
 
 .skill-desc {
-  color: #9ca3af;
-  font-size: 0.94rem;
-  line-height: 1.6;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
 }
 
 /* Creative Workflow */
 .workflow-block {
-  margin-top: 5rem;
+  margin-top: 4.5rem;
 }
 
 .workflow-header {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2.25rem;
 }
 
 .workflow-title {
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
-  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
   margin-bottom: 0.4rem;
 }
 
 .workflow-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 1.25rem;
+  gap: 1.15rem;
 }
 
 .workflow-step {
-  padding: 1.75rem 1.5rem;
-  border-radius: 20px;
+  padding: 1.65rem 1.45rem;
+  border-radius: var(--rounded-xl);
 }
 
 .workflow-num {
   display: inline-block;
-  font-family: var(--font-primary);
-  font-size: 1.75rem;
-  font-weight: 800;
-  margin-bottom: 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  margin-bottom: 0.65rem;
 }
 
 .workflow-step-title {
-  font-size: 1.1rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  color: #ffffff;
+  font-size: 1.08rem;
+  font-weight: 500;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
 }
 
 .workflow-step-desc {
-  color: #9ca3af;
-  font-size: 0.9rem;
-  line-height: 1.6;
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
 }
